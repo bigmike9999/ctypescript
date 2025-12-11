@@ -1,0 +1,21 @@
+{
+  "name": "react-typescript-components",
+  "version": "1.0.0",
+  "description": "React components converted to TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "react-scripts start",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.0"
+  }
+}
